@@ -18,7 +18,7 @@
 
 ## What is Network Scout?
 
-Most network apps tell you what your signal bars say. **Network Scout tells you the truth.**
+Most network apps tell you what your signal bars say which tbh is uselesss. How can ni have 4 full bars on 4G network but my messages still hangs? wtf? **Network Scout tells you the truth.**
 
 Open the app, walk around your house or building, and it silently measures your actual network quality at every spot — every 500ms. No tapping. No saving. No thinking. Just walk, and the app remembers the best spot it found.
 
@@ -26,14 +26,14 @@ Open the app, walk around your house or building, and it silently measures your 
 
 ## Features
 
-- 🟢 **Live score (0–100)** — composite of real ping latency + signal strength (dBm), updated every 500ms
-- 📶 **Real dBm reading** — not fake bars. Raw signal in decibels, the honest truth
-- 🏆 **Best spot tracker** — automatically remembers the highest-scoring location as you walk
-- 📊 **Live graph** — 2-minute trail of your signal as you move through the building
-- 📡 **Carrier + network type** — shows MTN, Glo, Airtel, 9mobile, AT&T, Vodafone etc + 5G/4G/3G/2G
-- 🎨 **Ambient background** — screen subtly shifts green (great) / amber (okay) / red (poor) based on current score
-- 🔔 **Haptic buzz** — phone vibrates when a new best spot is found
-- 🔋 **Ultra low data usage** — ping tests use ~1–2KB each. 30 minutes of scanning ≈ under 2MB total
+-  **Live score (0–100)** — composite of real ping latency + signal strength (dBm), updated every 500ms
+-  **Real dBm reading** — not fake bars. Raw signal in decibels, the honest truth
+-  **Best spot tracker** — automatically remembers the highest-scoring location as you walk
+-  **Live graph** — 2-minute trail of your signal as you move through the building
+-  **Carrier + network type** — shows MTN, Glo, Airtel, 9mobile, AT&T, Vodafone etc + 5G/4G/3G/2G
+-  **Ambient background** — screen subtly shifts green (great) / amber (okay) / red (poor) based on current score
+-  **Haptic buzz** — phone vibrates when a new best spot is found
+-  **Ultra low data usage** — ping tests use ~1–2KB each. 30 minutes of scanning ≈ under 2MB total
 
 ---
 
@@ -43,9 +43,9 @@ Open the app, walk around your house or building, and it silently measures your 
 |---|---|---|
 | Data per test | 10–50MB | ~1–2KB |
 | Updates | Manual, one at a time | Automatic, every 500ms |
-| Walk-around use | ❌ Not designed for it | ✅ Built exactly for this |
-| Honest signal | ❌ Shows carrier bars | ✅ Real dBm + ping |
-| Best spot memory | ❌ | ✅ Auto-tracked |
+| Walk-around use |  Not designed for it |  Built exactly for this |
+| Honest signal |  Shows carrier bars |  Real dBm + ping |
+| Best spot memory |  |  Auto-tracked |
 
 ---
 
@@ -86,9 +86,9 @@ As you walk:
 
 | Score | Label | Signal | Ping |
 |---|---|---|---|
-| 75–100 | 🟢 Great | -60 dBm or better | Under 80ms |
-| 45–74 | 🟡 Okay | -70 to -80 dBm | 80–300ms |
-| 0–44 | 🔴 Poor | -90 dBm or worse | 300ms+ or no internet |
+| 75–100 |  Great | -60 dBm or better | Under 80ms |
+| 45–74 |  Okay | -70 to -80 dBm | 80–300ms |
+| 0–44 |  Poor | -90 dBm or worse | 300ms+ or no internet |
 
 ---
 
@@ -117,10 +117,10 @@ Network Scout bypasses all of this by measuring **real latency** — can your ph
 
 ## Works anywhere
 
-- 🇳🇬 Nigeria — MTN, Glo, Airtel, 9mobile
-- 🇺🇸 USA — AT&T, Verizon, T-Mobile
-- 🇬🇧 UK — EE, O2, Vodafone, Three
-- 🌍 Anywhere — carrier name comes from your SIM, works globally
+-  Nigeria — MTN, Glo, Airtel, 9mobile
+-  USA — AT&T, Verizon, T-Mobile
+-  UK — EE, O2, Vodafone, Three
+-  Anywhere — carrier name comes from your SIM, works globally
 
 ---
 
